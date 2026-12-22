@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shower Set Image Converter</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 20px;
+}
+button {
+    padding: 12px 20px;
+    cursor: pointer;
+    margin: 12px 0;
+}
+li { margin: 8px 0; }
+</style>
+</head>
+<body>
+
+<h2>Shower Set Image Converter</h2>
+<p>Select all 22 standardized PNG images.</p>
+
+<input type="file" id="files" accept="image/png" multiple>
+<ul id="status"></ul>
+<button id="convert">Convert and Download</button>
+
+<script>
+const targets = {
+    "shower-set-standardized.png": {
+        name: "shower-set.webp",
+        type: "image/webp"
+    },
+
+    "complete-shower-set-standardized.png": {
+        name: "complete-shower-set.jfif",
+        type: "image/jpeg"
+    }
+};
+
+for (let i = 1; i <= 20; i++) {
+    const source = `shower-set-${i}-standardized.png`;
+    const target = `shower-set-${i}.webp`;
+
+    targets[source] = {
+        name: target,
+        type: "image/webp"
+    };
+}
+
+document.getElementById("convert").addEventListener("click", async () => {
+    const files = [...document.getElementById("files").files];
+    const status = document.getElementById("status");
+    status.innerHTML = "";
+
+    for (const [sourceName, target] of Object.entries(targets)) {
+        const file = files.find(
+            f => f.name.toLowerCase() === sourceName.toLowerCase()
+        );
+
+        if (!file) {
+            status.innerHTML += `<li>Missing: ${sourceName}</li>`;
+            continue;
+        }
+
+        try {
+            const bitmap = await createImageBitmap(file);
+            const canvas = document.createElement("canvas");
+
+            canvas.width = bitmap.width;
+            canvas.height = bitmap.height;
+
+            const ctx = canvas.getContext("2d");
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.drawImage(bitmap, 0, 0);
+            bitmap.close();
+
+            const blob = await new Promise(resolve =>
+                canvas.toBlob(resolve, target.type, 0.94)
+            );
+
+            if (!blob || blob.type !== target.type) {
+                throw new Error("Could not create " + target.type);
+            }
+
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+
+            a.href = url;
+            a.download = target.name;
+            a.click();
+
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+            status.innerHTML += `<li>Downloaded: ${target.name}</li>`;
+
+            await new Promise(resolve => setTimeout(resolve, 500));
+
+        } catch (error) {
+            status.innerHTML +=
+                `<li>Failed: ${target.name} — ${error.message}</li>`;
+        }
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "Rathore Hardware & Sanitary Store",
+  "short_name": "RathoreHardware",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#174c38",
+  "icons": [
+    {
+      "src": "/css/app.css",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

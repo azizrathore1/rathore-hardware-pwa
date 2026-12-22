@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PVC Pipe Image Comparison</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 25px;
+        background: #f3f4f6;
+    }
+    h2 { margin-bottom: 20px; }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+    }
+    .card {
+        background: white;
+        padding: 12px;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 2px 7px #00000015;
+    }
+    .image-box {
+        height: 190px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #fafafa;
+        border: 1px solid #ddd;
+    }
+    img {
+        max-width: 100%;
+        max-height: 180px;
+        object-fit: contain;
+    }
+    .filename { font-weight: bold; margin-top: 12px; }
+    .dimensions { color: #666; font-size: 13px; margin-top: 5px; }
+</style>
+</head>
+<body>
+
+<h2>PLASCO PVC Pipe – Image Comparison</h2>
+<div class="grid" id="gallery"></div>
+
+<script>
+const files = [
+    "pvc-pipe-1-standardized.png",
+    "pvc-pipe-2-standardized.png",
+    "pvc-pipe-3-standardized.png",
+    "pvc-pipe-4-standardized.png",
+    "pvc-pipe-5-standardized.png",
+    "pvc-pipe-6-standardized.png",
+    "pvc-pipe-7-standardized.png",
+    "pvc-pipe-8-standardized.png",
+    "pvc-pipe-9-standardized.png",
+    "pvc-pipe-10-standardized.png",
+    "pvc-pipe-11-standardized.png"
+];
+const gallery = document.getElementById("gallery");
+
+files.forEach(file => {
+    const card = document.createElement("div");
+    card.className = "card";
+
+    const box = document.createElement("div");
+    box.className = "image-box";
+
+    const img = document.createElement("img");
+    img.src = "pvc-pipe-standardized-preview/" + file;
+
+    const name = document.createElement("div");
+    name.className = "filename";
+    name.textContent = file;
+
+    const dimensions = document.createElement("div");
+    dimensions.className = "dimensions";
+
+    img.onload = () => {
+        dimensions.textContent =
+            img.naturalWidth + " × " + img.naturalHeight + " pixels";
+    };
+
+    img.onerror = () => {
+        dimensions.textContent = "Image could not load";
+    };
+
+    box.appendChild(img);
+    card.appendChild(box);
+    card.appendChild(name);
+    card.appendChild(dimensions);
+    gallery.appendChild(card);
+});
+</script>
+
+</body>
+</html>

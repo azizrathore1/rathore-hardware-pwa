@@ -1,0 +1,954 @@
+[
+    {
+        "name": "PLASCO PPRC Pipe PN-16 20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 20mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-16 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 25mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-16 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 32mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-16 40mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 40mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-16 50mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 50mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-16 63mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 63mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-16 75mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 75mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-16 90mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 90mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-16 110mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-16, 110mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 20mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 25mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 32mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 40mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 40mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 50mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 50mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 63mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 63mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 75mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 75mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 90mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 90mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-20 110mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-20, 110mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 20mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 25mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 32mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 40mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 40mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 50mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 50mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 63mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 63mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 75mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 75mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 90mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 90mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO PPRC Pipe PN-25 110mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Pipe",
+        "description": "PLASCO PPRC Pipe PN-25, 110mm",
+        "stock_unit": "FT",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 40mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 40mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 50mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 50mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 63mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 63mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 75mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 75mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 90mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 90mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 90 110mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 90, 110mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 45 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 45, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 45 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 45, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 45 40mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 45, 40mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 45 50mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 45, 50mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 45 63mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 45, 63mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 45 75mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 45, 75mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 45 90mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 45, 90mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Elbow 45 110mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Elbow 45, 110mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 40mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 40mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 50mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 50mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 63mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 63mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 75mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 75mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 90mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 90mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee 110mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee, 110mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 40mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 40mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 50mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 50mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 63mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 63mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 75mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 75mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 90mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 90mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket 110mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket, 110mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Cap 20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Cap, 20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Cap 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Cap, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Cap 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Cap, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Cap 40mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Cap, 40mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Cap 50mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Cap, 50mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Cap 63mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Cap, 63mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Cap 75mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Cap, 75mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Cap 110mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Cap, 110mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee Reducer 25x20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee Reducer, 25x20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee Reducer 32x20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee Reducer, 32x20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee Reducer 32x25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee Reducer, 32x25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee Reducer 40x25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee Reducer, 40x25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Tee Reducer 40x32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Tee Reducer, 40x32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket Reducer 25x20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket Reducer, 25x20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket Reducer 32x20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket Reducer, 32x20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket Reducer 32x25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket Reducer, 32x25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Socket Reducer 40x25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Socket Reducer, 40x25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Reducer Elbow 25x20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Reducer Elbow, 25x20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Reducer Elbow 32x20mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Reducer Elbow, 32x20mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Reducer Elbow 32x25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Reducer Elbow, 32x25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Elbow 20x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Elbow, 20x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Elbow 25x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Elbow, 25x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Elbow 25x3\/4",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Elbow, 25x3\/4",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Elbow 32x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Elbow, 32x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Elbow 32x3\/4",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Elbow, 32x3\/4",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Elbow 32x1",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Elbow, 32x1",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Tee 20x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Tee, 20x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Tee 25x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Tee, 25x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Tee 25x3\/4",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Tee, 25x3\/4",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Tee 32x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Tee, 32x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Socket 20x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Socket, 20x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Socket 25x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Socket, 25x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Socket 25x3\/4",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Socket, 25x3\/4",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Socket 32x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Socket, 32x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Male Socket 20x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Male Socket, 20x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Male Socket 25x1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Male Socket, 25x1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Male Socket 25x3\/4",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Male Socket, 25x3\/4",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Union 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Union, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Union 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Union, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Female Union 25x3\/4",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Female Union, 25x3\/4",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Victorian Gate Valve 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Victorian Gate Valve, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Victorian Gate Valve 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Victorian Gate Valve, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Gate Valve 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Gate Valve, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Gate Valve 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Gate Valve, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Ball Valve 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Ball Valve, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Ball Valve 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Ball Valve, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Non Return Valve 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Non Return Valve, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Non Return Valve 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Non Return Valve, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Under Ground Gate Valve Plastic 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Under Ground Gate Valve Plastic, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Pipe Clip 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Pipe Clip, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Pipe Clip 32mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Pipe Clip, 32mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Pipe Bend 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Pipe Bend, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Bridge Bend 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Bridge Bend, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO Over Cross 25mm",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC Over Cross, 25mm",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Plug 1\/2",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Plug, 1\/2",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Plug 3\/4",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Plug, 3\/4",
+        "stock_unit": "Piece",
+        "status": "active"
+    },
+    {
+        "name": "PLASCO End Plug 1",
+        "brand": "PLASCO",
+        "product_type": "PPRC Fitting",
+        "description": "PLASCO PPRC End Plug, 1",
+        "stock_unit": "Piece",
+        "status": "active"
+    }
+]

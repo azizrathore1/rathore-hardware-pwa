@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PVC Pipe Image Processor</title>
+<style>
+body{font-family:Arial;background:#f3f4f6;margin:20px}
+h2{margin-bottom:8px}
+.note{color:#555;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:white;padding:14px;border-radius:9px}
+canvas{width:100%;max-width:300px;display:block;margin:auto;border:1px solid #ddd}
+input[type=range]{width:100%}
+button{padding:9px 14px;border:0;border-radius:5px;background:#1769aa;color:white;cursor:pointer}
+.filename{font-weight:bold;margin:12px 0}
+</style>
+</head>
+<body>
+<h2>PVC Pipe Image Processor</h2>
+<p class="note">Select the 11 original images to create adjustable square previews. The original files will not be changed.</p>
+
+<input type="file" id="files" accept="image/*" multiple>
+<div class="grid" id="gallery"></div>
+
+<script>
+const gallery=document.getElementById('gallery');
+
+document.getElementById('files').addEventListener('change',event=>{
+    gallery.innerHTML='';
+
+    [...event.target.files]
+    .filter(file=>file.name.toLowerCase()!=='pvc-pipe-12.jfif')
+    .forEach(file=>{
+        const url=URL.createObjectURL(file);
+        const img=new Image();
+
+        img.onload=()=>{
+            const card=document.createElement('div');
+            card.className='card';
+
+            const name=document.createElement('div');
+            name.className='filename';
+            name.textContent=file.name;
+
+            const canvas=document.createElement('canvas');
+            canvas.width=500;
+            canvas.height=500;
+            const ctx=canvas.getContext('2d');
+
+            const label=document.createElement('label');
+            label.textContent='Pipe size adjustment: ';
+
+            const range=document.createElement('input');
+            range.type='range';
+            range.min='0.7';
+            range.max='2.5';
+            range.step='0.05';
+            range.value='1';
+
+            const value=document.createElement('div');
+            value.textContent='1.00×';
+
+            function draw(){
+                const zoom=Number(range.value);
+                ctx.fillStyle='#ffffff';
+                ctx.fillRect(0,0,500,500);
+
+                const scale=Math.min(460/img.width,460/img.height)*zoom;
+                const w=img.width*scale;
+                const h=img.height*scale;
+
+                ctx.drawImage(img,(500-w)/2,(500-h)/2,w,h);
+                value.textContent=zoom.toFixed(2)+'×';
+            }
+
+            range.addEventListener('input',draw);
+
+            const download=document.createElement('button');
+            download.textContent='Download standardized image';
+            download.onclick=()=>{
+                canvas.toBlob(blob=>{
+                    const a=document.createElement('a');
+                    const link=URL.createObjectURL(blob);
+                    a.href=link;
+                    a.download=file.name.replace(/\.(jfif|webp|jpg|jpeg|png)$/i,'')+'-standardized.png';
+                    a.click();
+                    URL.revokeObjectURL(link);
+                },'image/png');
+            };
+
+            card.append(name,canvas,label,range,value,download);
+            gallery.appendChild(card);
+            draw();
+            URL.revokeObjectURL(url);
+        };
+
+        img.src=url;
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+/* ==========================================================================
+   Rathore Hardware & Sanitary Store - Storefront Interactions
+   ========================================================================== */
+
+(function () {
+    // Shared state inside scope
+    window.currentCategoryFilter = 'all';
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const searchInput = document.getElementById('storefront-search');
+        if (searchInput) {
+            let searchScrollTimer;
+
+            searchInput.addEventListener('input', (e) => {
+                const query = e.target.value.toLowerCase().trim();
+
+                // Cancel the previous scheduled scroll
+                clearTimeout(searchScrollTimer);
+
+                // Immediately filter using the latest search
+                applyFilters(query);
+
+                if (query.length > 0) {
+                    searchScrollTimer = setTimeout(() => {
+                        const visibleProducts = Array.from(
+                            document.querySelectorAll('.product-card')
+                        ).filter(card => getComputedStyle(card).display !== 'none');
+
+                        if (visibleProducts.length > 0) {
+                            visibleProducts[0].scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'center'
+                            });
+                        }
+                    }, 700);
+                }
+            });
+        }
+    });
+
+    /**
+     * Send Custom Quotation Request via WhatsApp
+     */
+    window.sendCustomQuotation = function (e) {
+        e.preventDefault();
+        const name = document.getElementById('customerName').value;
+        const phone = document.getElementById('customerPhone').value;
+        const requirements = document.getElementById('customerRequirements').value;
+
+        const whatsappNumber = "923338401850"; // Rathore Hardware WhatsApp Line
+        const message = `*New Quotation Request - Rathore Hardware*\n\n*Name:* ${name}\n*Contact:* ${phone}\n*Requirements / Materials:* \n${requirements}`;
+
+        const encodedMessage = encodeURIComponent(message);
+        window.open(`https://wa.me/${whatsappNumber}?text=${encodedMessage}`, '_blank');
+    };
+
+    /**
+     * Main Parent Category Selection Handler
+     */
+    window.selectMainCategory = function (catSlug) {
+        // 1. Update pill button active states
+        document.querySelectorAll('.cat-pill').forEach(btn => btn.classList.remove('active'));
+        const activePill = document.getElementById('pill-' + catSlug);
+        if (activePill) activePill.classList.add('active');
+
+        // 2. Reset subcategory card selection highlights
+        document.querySelectorAll('.subcat-card').forEach(card => card.classList.remove('active'));
+
+        // 3. Toggle subcategory image bars visibility
+        const sanitaryBar   = document.getElementById('sanitary-subcategories-bar');
+        const pvcBar        = document.getElementById('pvc-subcategories-bar');
+        const pprcBar       = document.getElementById('pprc-subcategories-bar');
+        const plumbingBar   = document.getElementById('plumbing-subcategories-bar');
+        const waterTanksBar = document.getElementById('watertanks-subcategories-bar');
+        const waterHeatersBar = document.getElementById('waterheaters-subcategories-bar');
+
+        if (sanitaryBar)   sanitaryBar.style.display   = (catSlug === 'sanitary')          ? 'block' : 'none';
+        if (pvcBar)        pvcBar.style.display        = (catSlug === 'pvc-pipes')          ? 'block' : 'none';
+        if (pprcBar)       pprcBar.style.display       = (catSlug === 'pprc-pipes')         ? 'block' : 'none';
+        if (plumbingBar)   plumbingBar.style.display   = (catSlug === 'plumbing-fittings')  ? 'block' : 'none';
+        if (waterTanksBar) waterTanksBar.style.display = (catSlug === 'water-tanks')        ? 'block' : 'none';
+        if (waterHeatersBar) waterHeatersBar.style.display = (catSlug === 'water-heaters-geysers') ? 'block' : 'none';
+        // 4. Trigger category filter on product grid
+        window.filterByCategory(catSlug);
+    };
+
+    /**
+     * Subcategory Card Click Handler
+     */
+    window.filterSubcategory = function (subSlug) {
+        // Highlight active subcategory card
+        document.querySelectorAll('.subcat-card').forEach(card => card.classList.remove('active'));
+        if (window.event && window.event.currentTarget) {
+            window.event.currentTarget.classList.add('active');
+        }
+
+        // Filter product grid by exact subcategory slug
+        window.filterByCategory(subSlug);
+    };
+
+    /**
+     * Filter product grid by category slug
+     */
+    window.filterByCategory = function (slug) {
+        window.currentCategoryFilter = slug;
+        const searchInput = document.getElementById('storefront-search');
+        const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+
+        const resetBtn = document.getElementById('reset-filter-btn');
+        if (resetBtn) {
+            resetBtn.style.display = slug === 'all' ? 'none' : 'inline-block';
+        }
+
+        const countLabel = document.getElementById('product-count-label');
+        if (countLabel) {
+            const formattedTitle = slug.replace(/-/g, ' ').toUpperCase();
+            countLabel.textContent = (slug === 'all')
+                ? 'Explore products available from our store. Contact us for current prices and availability.'
+                : `Showing products for range: ${formattedTitle}`;
+        }
+
+        applyFilters(query);
+
+        // Smooth scroll down to product grid when a category or subcategory is clicked
+        const productsSection = document.getElementById('products');
+        if (productsSection) {
+            productsSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    };
+
+    /**
+     * Apply combined search query and category filters
+     */
+    window.applyFilters = function (query) {
+        const cards = document.querySelectorAll('.product-card');
+        const clearBtn = document.getElementById('clear-search-btn');
+        const noResults = document.getElementById('no-search-results');
+        let visibleCount = 0;
+
+        if (clearBtn) {
+            clearBtn.style.display = query.length > 0 ? 'inline-block' : 'none';
+        }
+
+        cards.forEach((card) => {
+            const searchText = (card.getAttribute('data-search') || '').toLowerCase();
+            const cardCategory = card.getAttribute('data-category') || '';
+
+            const searchWords = query.split(/\s+/).filter(Boolean);
+            const matchesSearch = searchWords.every(word => searchText.includes(word));
+            const parentCategory = card.getAttribute('data-parent-category') || '';
+
+            const matchesCategory =
+                window.currentCategoryFilter === 'all' ||
+                cardCategory === window.currentCategoryFilter ||
+                parentCategory === window.currentCategoryFilter;
+
+            if (matchesSearch && matchesCategory) {
+                card.style.display = 'flex';
+                visibleCount++;
+            } else {
+                card.style.display = 'none';
+            }
+        });
+
+        if (noResults) {
+            noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+        }
+    };
+
+    /**
+     * Clear search input and reset filter
+     */
+    window.clearStorefrontSearch = function () {
+        const searchInput = document.getElementById('storefront-search');
+        if (searchInput) {
+            searchInput.value = '';
+            applyFilters('');
+        }
+    };
+})();
