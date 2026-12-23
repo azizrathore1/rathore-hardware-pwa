@@ -1474,7 +1474,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <strong>Rathore Hardware &amp; Sanitary Store</strong>
+        <strong>Rathore Hardware & Sanitary Store</strong>
 
         <p>Larri Adda, Kunjah, Gujrat, Punjab, Pakistan</p>
 
@@ -1483,8 +1483,12 @@
             WhatsApp: +92 333 8401850
         </p>
 
+        <div class="mt-3">
+            @include('partials.social-links')
+        </div>
+
         <p>
-            &copy; {{ date('Y') }} Rathore Hardware &amp; Sanitary Store.
+            © {{ date('Y') }} Rathore Hardware & Sanitary Store.
             All rights reserved.
         </p>
     </footer>

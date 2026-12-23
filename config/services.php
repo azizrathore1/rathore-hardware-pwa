@@ -34,5 +34,11 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'store' => [
+    'google_maps' => env('STORE_GOOGLE_MAPS_URL'),
+    'facebook'    => env('STORE_FACEBOOK_URL'),
+    'instagram'   => env('STORE_INSTAGRAM_URL'),
+    'whatsapp'    => env('STORE_WHATSAPP_NUMBER'),
+],
 
 ];
