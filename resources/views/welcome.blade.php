@@ -468,7 +468,7 @@
                     <div class="subcat-grid">
                         <a href="{{ route('category.show', 'pvc-drainage-pipes') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pvc-drainage-pipes.JFIF') }}" alt="Drainage Pipes" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=PVC+Pipes';" />
+                                <img src="{{ asset('images/subcategories/pvc-drainage-pipes.jfif') }}" alt="Drainage Pipes" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=PVC+Pipes';" />
                             </div>
                             <span>Drainage Pipes</span>
                         </a>
@@ -541,7 +541,7 @@
                         <a href="{{ route('category.show', ['slug' => 'pvc-traps-waste']) }}"
                            class="subcat-card">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pvc-traps-waste.JFIF') }}"
+                                <img src="{{ asset('images/subcategories/pvc-traps-waste.jfif') }}"
                                      alt="P-Traps & Waste">
                             </div>
                             <span>P-Traps &amp; Waste</span>
@@ -550,7 +550,7 @@
                         <a href="{{ route('category.show', ['slug' => 'pvc-sockets-reducers']) }}"
                            class="subcat-card">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pvc-solvents-cement.JFIF') }}"
+                                <img src="{{ asset('images/subcategories/pvc-solvents-cement.jfif') }}"
                                      alt="Sockets & Reducers">
                             </div>
                             <span>Sockets &amp; Reducers</span>
@@ -614,7 +614,7 @@
                         <!-- All PPRC Pipes -->
                         <a href="{{ route('category.show', 'pprc-pipes') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pprc-water-pipes.JFIF') }}" alt="All PPRC Pipes" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=PPRC+Pipes';" />
+                                <img src="{{ asset('images/subcategories/pprc-water-pipes.jfif') }}" alt="All PPRC Pipes" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=PPRC+Pipes';" />
                             </div>
                             <span>All PPRC Pipes</span>
                         </a>
@@ -712,14 +712,14 @@
 
                         <a href="{{ route('category.show', 'pprc-threaded-fittings') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pprc-threaded-fittings.JFIF') }}" alt="Threaded Fittings" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Threaded';" />
+                                <img src="{{ asset('images/subcategories/pprc-threaded-fittings.jfif') }}" alt="Threaded Fittings" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Threaded';" />
                             </div>
                             <span>Threaded Fittings</span>
                         </a>
 
                         <a href="{{ route('category.show', 'pprc-valves-stopcocks') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pprc-valves-stopcocks.JFIF') }}" alt="Valves & Stopcocks" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Valves';" />
+                                <img src="{{ asset('images/subcategories/pprc-valves-stopcocks.jfif') }}" alt="Valves & Stopcocks" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Valves';" />
                             </div>
                             <span>Valves &amp; Stopcocks</span>
                         </a>
@@ -736,13 +736,13 @@
                     <div class="subcat-grid">
                         <a href="{{ route('category.show', 'gate-ball-valves') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/gate-ball-valves.JFIF') }}" alt="Gate & Ball Valves" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Valves';" />
+                                <img src="{{ asset('images/subcategories/gate-ball-valves.jfif') }}" alt="Gate & Ball Valves" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Valves';" />
                             </div>
                             <span>Gate &amp; Ball Valves</span>
                         </a>
                         <a href="{{ route('category.show', 'gi-brass-fittings') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/gi-brass-fittings.JFIF') }}" alt="GI & Brass Fittings" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=GI+Fittings';" />
+                                <img src="{{ asset('images/subcategories/gi-brass-fittings.jfif') }}" alt="GI & Brass Fittings" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=GI+Fittings';" />
                             </div>
                             <span>GI &amp; Brass Fittings</span>
                         </a>
@@ -754,7 +754,7 @@
                         </a>
                         <a href="{{ route('category.show', 'tank-float-valves') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/tank-float-valves.JFIF') }}" alt="Tank Float Valves" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Float+Valves';" />
+                                <img src="{{ asset('images/subcategories/tank-float-valves.jfif') }}" alt="Tank Float Valves" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Float+Valves';" />
                             </div>
                             <span>Tank Float Valves</span>
                         </a>
@@ -766,7 +766,7 @@
                         </a>
                         <a href="{{ route('category.show', 'teflon-tape-sealants') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/teflon-tape-sealants.JFIF') }}" alt="Teflon Tape & Sealants" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Teflon';" />
+                                <img src="{{ asset('images/subcategories/teflon-tape-sealants.jfif') }}" alt="Teflon Tape & Sealants" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Teflon';" />
                             </div>
                             <span>Teflon &amp; Sealants</span>
                         </a>
@@ -781,31 +781,31 @@
                     <div class="subcat-grid">
                         <a href="{{ route('category.show', 'overhead-plastic-tanks') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/overhead-plastic-tanks.JFIF') }}" alt="Overhead Plastic Tanks" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Overhead+Tanks';" />
+                                <img src="{{ asset('images/subcategories/overhead-plastic-tanks.jfif') }}" alt="Overhead Plastic Tanks" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Overhead+Tanks';" />
                             </div>
                             <span>Overhead Plastic Tanks</span>
                         </a>
                         <a href="{{ route('category.show', 'underground-water-tanks') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/underground-water-tanks.JFIF') }}" alt="Underground Water Tanks" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Underground';" />
+                                <img src="{{ asset('images/subcategories/underground-water-tanks.jfif') }}" alt="Underground Water Tanks" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Underground';" />
                             </div>
                             <span>Underground Tanks</span>
                         </a>
                         <a href="{{ route('category.show', 'fiberglass-tanks') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/fiberglass-tanks.JFIF') }}" alt="Fiberglass Tanks" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Fiberglass';" />
+                                <img src="{{ asset('images/subcategories/fiberglass-tanks.jfif') }}" alt="Fiberglass Tanks" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Fiberglass';" />
                             </div>
                             <span>Fiberglass Tanks</span>
                         </a>
                         <a href="{{ route('category.show', 'tank-adapters-outlets') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/tank-adapters-outlets.JFIF') }}" alt="Tank Adapters & Outlets" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Tank+Adapters';" />
+                                <img src="{{ asset('images/subcategories/tank-adapters-outlets.jfif') }}" alt="Tank Adapters & Outlets" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Tank+Adapters';" />
                             </div>
                             <span>Tank Outlets &amp; Connectors</span>
                         </a>
                         <a href="{{ route('category.show', 'automatic-level-controllers') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/automatic-level-controllers.JFIF') }}" alt="Automatic Level Controllers" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Level+Switches';" />
+                                <img src="{{ asset('images/subcategories/automatic-level-controllers.jfif') }}" alt="Automatic Level Controllers" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Level+Switches';" />
                             </div>
                             <span>Automatic Float Switches</span>
                         </a>
@@ -1076,7 +1076,7 @@
                         <!-- BURJ -->
                         <div class="swiper-slide">
                             <div class="brand-slide-card">
-                                <img src="{{ asset('images/brands/burj.JFIF') }}" alt="BURJ Logo" onerror="this.onerror=null; this.src='https://via.placeholder.com/150x60?text=BURJ';" />
+                                <img src="{{ asset('images/brands/burj.jfif') }}" alt="BURJ Logo" onerror="this.onerror=null; this.src='https://via.placeholder.com/150x60?text=BURJ';" />
                                 <span class="brand-subtext">PPRC Pipes</span>
                             </div>
                         </div>
