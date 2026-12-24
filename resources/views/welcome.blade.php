@@ -981,28 +981,28 @@
 
                         <a href="{{ route('category.show', 'instant-gas-water-heater-geyser') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('storage/products/instant-gas-geyser.webp') }}" alt="Instant Gas Water Heater Geyser" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Instant+Geyser';" />
+                                <img src="{{ asset('images/products/instant-gas-geyser.webp') }}" alt="Instant Gas Water Heater Geyser" onerror="this.onerror=null; this.src='{{ asset('images/no-image.png') }}';" />
                             </div>
                             <span>Instant Gas Water Heater Geyser</span>
                         </a>
 
                         <a href="{{ route('category.show','electric-water-heater-geyser') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('storage/products/electric-water-geyser.webp') }}" alt="Electric Water Heater Geyser" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Electric+Geyser';" />
+                                <img src="{{ asset('images/products/electric-water-geyser.webp') }}" alt="Electric Water Heater Geyser" onerror="this.onerror=null; this.src='{{ asset('images/no-image.png') }}';" />
                             </div>
                             <span>Electric Water Heater Geyser</span>
                         </a>
 
                         <a href="{{ route('category.show','gas-geyser') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('storage/products/gas-geyser.webp') }}" alt="Gas Geyser" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Gas+Geyser';" />
+                                <img src="{{ asset('images/products/gas-geyser.webp') }}" alt="Gas Geyser" onerror="this.onerror=null; this.src='{{ asset('images/no-image.png') }}';" />
                             </div>
                             <span>Gas Geyser</span>
                         </a>
 
                         <a href="{{ route('category.show', 'eco-power-watt-control-solar-water-heaters') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('storage/products/solar-water-heater.webp') }}" alt="Eco Power Watt Control and Solar Water Heaters" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Solar+Heater';" />
+                                <img src="{{ asset('images/products/solar-water-heater.webp') }}" alt="Eco Power Watt Control and Solar Water Heaters" onerror="this.onerror=null; this.src='{{ asset('images/no-image.png') }}';" />
                             </div>
                             <span>Eco Power Watt Control &amp; Solar Water Heaters</span>
                         </a>
@@ -1184,9 +1184,9 @@
                         <a href="{{ route('category.show', $geyser['slug']) }}"
                            style="display:block;width:100%;text-decoration:none;color:inherit;">
 
-                            <img src="{{ asset('storage/products/' . $geyser['image']) }}"
+                            <img src="{{ asset('images/products/' . $geyser['image']) }}"
                                  alt="{{ $geyser['alt'] }}"
-                                 style="width:100%;height:180px;object-fit:contain;margin-bottom:14px;">
+                                 onerror="this.onerror=null; this.src='{{ asset('images/no-image.png') }}';" />
 
                             <h3>{{ $geyser['name'] }}</h3>
                             <span>{{ $geyser['type'] }}</span>
