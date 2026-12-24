@@ -390,28 +390,28 @@
                         <!-- Newly Added Kitchen Hardware Subcategories -->
                         <a href="{{ route('category.show', 'single-bowl-hand-made-kitchen-sink') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('storage/products/single-bowl-handmade-sink-black.webp') }}" alt="Single Bowl Hand Made Kitchen Sink" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Single+Bowl+Sink';" />
+                               <img src="{{ asset('images/subcategories/single-bowl-hand-made-kitchen-sink.webp') }}" alt="Single Bowl Hand Made Kitchen Sink" />
                             </div>
                             <span>Single Bowl Hand Made Sink</span>
                         </a>
 
                         <a href="{{ route('category.show', 'double-bowl-hand-made-kitchen-sink') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('storage/products/double-bowl-handmade-sink-black.webp') }}" alt="Double Bowl Hand Made Kitchen Sink" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Double+Bowl+Sink';" />
+                                <img src="{{ asset('images/subcategories/double-bowl-hand-made-kitchen-sink.webp') }}" alt="Double Bowl Hand Made Kitchen Sink" />
                             </div>
                             <span>Double Bowl Hand Made Sink</span>
                         </a>
 
                         <a href="{{ route('category.show', 'kitchen-accessories') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('storage/products/kitchen-counter-dish-drainer.webp') }}" alt="Kitchen Accessories" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Kitchen+Accessories';" />
+                                <img src="{{ asset('images/subcategories/kitchen-accessories.webp') }}" alt="Kitchen Accessories" />
                             </div>
                             <span>Kitchen Accessories</span>
                         </a>
 
                         <a href="{{ route('category.show', 'kitchen-hood') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('storage/products/super-asia-hood-sa701.webp') }}" alt="Kitchen Hood" onerror="this.onerror=null; this.src='https://via.placeholder.com/120x100?text=Kitchen+Hood';" />
+                                <img src="{{ asset('images/subcategories/kitchen-hood.webp') }}" alt="Kitchen Hood" />
                             </div>
                             <span>Kitchen Hood</span>
                         </a>
