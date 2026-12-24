@@ -1482,11 +1482,9 @@
             Phone: +92 312 6276558 |
             WhatsApp: +92 333 8401850
         </p>
-
-        <div class="mt-3">
-            @include('partials.social-links')
+        <div class="social-links" style="margin-top: 0.75rem;">
+             @include('partials.social-links')
         </div>
-
         <p>
             © {{ date('Y') }} Rathore Hardware & Sanitary Store.
             All rights reserved.

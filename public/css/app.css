@@ -1180,3 +1180,18 @@ body.admin-products-body {
     height: auto;
     box-sizing: border-box;
 }
+.footer .social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.75rem;
+}
+
+.footer .social-links svg,
+.footer svg {
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    flex-shrink: 0;
+}
