@@ -621,9 +621,7 @@
                         <!-- PN-16 Pipes -->
                         <a href="{{ route('category.show', 'pprc-pn16-pipes') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pprc-pn-16-pipes.jfif') }}" alt="PPRC PN-16 Pipes" />
-                                     alt="PPRC PN-16 Pipes"
-                                     onerror="this.onerror=null; this.src='{{ asset('images/no-image.png') }}';" />
+                                <img src="{{ asset('images/subcategories/pprc-pn-16-pipes.jfif') }}" alt="PPRC PN-16 Pipes" onerror="this.onerror=null; this.src='{{ asset('images/subcategories/pprc-water-pipes.jfif') }}';" />
                             </div>
                             <span>PN-16 Pipes</span>
                         </a>
@@ -631,9 +629,7 @@
                         <!-- PN-20 Pipes -->
                         <a href="{{ route('category.show', 'pprc-pn20-pipes') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pprc-pn-20-pipes.jfif') }}" alt="PPRC PN-20 Pipes" />
-                                     alt="PPRC PN-20 Pipes"
-                                     onerror="this.onerror=null; this.src='{{ asset('images/no-image.png') }}';" />
+                                <img src="{{ asset('images/subcategories/pprc-pn-20-pipes.jfif') }}" alt="PPRC PN-20 Pipes" onerror="this.onerror=null; this.src='{{ asset('images/subcategories/pprc-water-pipes.jfif') }}';" />
                             </div>
                             <span>PN-20 Pipes</span>
                         </a>
@@ -641,9 +637,7 @@
                         <!-- PN-25 Pipes -->
                         <a href="{{ route('category.show', 'pprc-pn25-pipes') }}" class="subcat-card" style="text-decoration: none; color: inherit;">
                             <div class="subcat-img-wrapper">
-                                <img src="{{ asset('images/subcategories/pprc-pn-25-pipes.jfif') }}" alt="PPRC PN-25 Pipes" />
-                                     alt="PPRC PN-25 Pipes"
-                                     onerror="this.onerror=null; this.src='{{ asset('images/no-image.png') }}';" />
+                                <img src="{{ asset('images/subcategories/pprc-pn-25-pipes.jfif') }}" alt="PPRC PN-25 Pipes" onerror="this.onerror=null; this.src='{{ asset('images/subcategories/pprc-water-pipes.jfif') }}';" />
                             </div>
                             <span>PN-25 Pipes</span>
                         </a>
